@@ -1,0 +1,189 @@
+body 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    min-height: 100dvh;
+    margin: 0;
+    padding: 20px;
+    background-color: #021325; 
+    font-family: sans-serif;
+}
+
+.Container 
+{
+    width: 50%;
+    max-width: 100%;
+
+    border: rgba(55, 157, 175, 0.6) 2px solid;
+    background-color: #37aa8f;
+
+    border-radius: 30px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+
+h1, h2 
+{
+    color: white; 
+    /*                Handy          PC     */ 
+    font-size: clamp(1.3rem, 2.5vw, 2.2rem);
+    text-align: center;
+}
+
+h3
+{
+    color: white; 
+    font-size: clamp(1rem, 2.5vw, 1.8rem);
+}
+
+#answer-buttons
+{
+    width: 100%;
+    max-width: 100%;
+
+    border-radius: 30px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn 
+{
+    border-radius: 20px;
+
+    width: 60%;
+    max-width: 100%;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+    font-size: 16px;
+    border: 2px solid white; 
+}
+
+.Selection
+{
+    background-color: aliceblue;
+}
+
+
+.SelectionR
+{
+    color: white;
+    background-color: rgb(44, 194, 102);
+}
+
+.SelectionF
+{
+    color: white; 
+    background-color: rgb(189, 67, 46);
+}
+
+.Selection:hover 
+{
+   background-color: rgb(152, 184, 211);
+   border: rgb(152, 184, 211) 2px solid; 
+   color: white;  
+}
+
+.btnContainer
+{
+    width: 100%;
+    max-width: 100%;
+
+    border-radius: 30px;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.back
+{
+    background-color: rgb(243, 158, 31);
+    border: 2px solid rgb(223, 141, 40);
+    border-radius: 20px;
+    color: white; 
+    width: 10%;
+    max-width: 100%;
+    height: 35px;
+    margin-right: 20px;
+}
+
+#next-btn
+{
+    background-color: rgb(179, 51, 168);
+    border: 2px solid rgb(187, 58, 175);
+    border-radius: 20px;
+    color: white; 
+    width: 10%;
+    max-width: 100%;
+    height: 35px;
+    margin-left: 20px;
+}
+
+
+@media only screen and (max-width:500px)
+{
+
+    .Container 
+    {
+        width: 85%;
+    }
+
+    .Selection
+    {
+        width: 90%;
+    }
+
+    .back
+    {
+        width: 30%;
+    }   
+
+    #next-btn
+    {
+        width: 35%;
+    }
+
+}
+
+@media only screen and (min-width:501px) and (max-width:768px)
+{
+    .Container 
+    {
+        width: 85%;
+    }
+
+    .Selection
+    {
+        width: 90%;
+    }
+
+    .back
+    {
+        width: 30%;
+    }   
+
+    #next-btn
+    {
+        width: 35%;
+    }
+}

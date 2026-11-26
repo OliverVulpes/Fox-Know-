@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Quiz.css">
+    <title>Quiz</title>
+</head>
+<body>
+    <div class="Container">
+        <h1 id="question">Frage 1</h1>
+        <h2 id="score">0/0</h2>
+        <div id="answer-buttons">
+            <input type="button" class="btn Selection" id="Question1" onclick="CheckQuestion(0)" value="Antwort 1"/>
+            <input type="button" class="btn Selection" id="Question2" onclick="CheckQuestion(1)" value="Antwort 2"/>
+            <input type="button" class="btn Selection" id="Question3" onclick="CheckQuestion(2)" value="Antwort 3"/>
+            <input type="button" class="btn Selection" id="Question4" onclick="CheckQuestion(3)" value="Antwort 4"/>
+        </div>
+        <div class="btnContainer">
+            <input type="button" value="Startseite" class="back" id="back">
+            <input type="button" value="Nächste Frage" id="next-btn">
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

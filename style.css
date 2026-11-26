@@ -1,0 +1,118 @@
+body 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    min-height: 100dvh;
+    margin: 0;
+    padding: 20px;
+    background-color: #021325; 
+    font-family: sans-serif;
+}
+
+
+.Container 
+{
+    width: 50%;
+    max-width: 100%;
+
+    border: rgba(55, 157, 175, 0.6) 2px solid;
+    background-color: #37aa8f;
+
+    border-radius: 30px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+h1, h2 
+{
+    color: white; 
+}
+
+h3 
+{
+    color: white; 
+    text-align: center;
+}
+
+.btncontainer
+{
+
+    width: 100%;
+    max-width: 100%;
+
+    border-radius: 30px;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn
+{
+    border-radius: 20px;
+    color: white; 
+    width: 20%;
+    max-width: 100%;
+    height: 45px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+
+.it 
+{
+    background-color: rgb(24, 23, 23);
+    color: #16C60C; 
+    border: 2px solid #16C60C;
+}
+
+.history 
+{
+    background-color: #B8860B;
+    color: #1F4E5F; 
+    border: 2px solid #1F4E5F; 
+}
+
+.games 
+{
+    background-color: rgb(3, 0, 202);
+    color: #ff3c3c; 
+    border: 2px solid #ff3c3c;
+}
+
+
+@media only screen and (max-width:500px)
+{
+    .Container
+    {
+        width: 100%;
+    }
+
+    .btn
+    {
+        width: 50%;
+    }
+}
+
+@media only screen and (min-width:501px) and (max-width:768px)
+{
+
+    .Container
+    {
+        width: 100%;
+    }
+
+    .btn
+    {
+        width: 80%;
+    }
+
+}

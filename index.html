@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Startseite</title>
+</head>
+<body>
+    <div class="Container">
+        <h1>Fox-Know</h1>
+        <h3>Fox-Know ist ein Quiz, das den Nutzer ein Thema wählen lässt (IT, Geschichte oder Videospiele) <br> und ihn dann auf eine Quiz-Seite weiterleitet, auf der 10 Multiple-Choice-Fragen beantwortet werden können. <br>Am Ende wird das Ergebnis in Prozent angezeigt, zusammen mit einer kleinen Bewertung.</h3>
+        <h2>---- Themenauswahl ------</h2>
+        <div class="btncontainer">
+            <input type="button" class="btn it" value="IT" id="IT">
+            <input type="button" class="btn history" value="Geschichte" id="Geschichte">
+            <input type="button" class="btn games" value="Videospiele" id="VideoSpiele">
+        </div>
+    </div>
+
+    <script>
+        // Beispiel für den IT-Button
+document.getElementById("IT").addEventListener("click", function() {
+    window.location.href = "Quiz.html?thema=IT";
+});
+
+document.getElementById("Geschichte").addEventListener("click", function() {
+    window.location.href = "Quiz.html?thema=Geschichte";
+});
+
+document.getElementById("VideoSpiele").addEventListener("click", function() {
+    window.location.href = "Quiz.html?thema=VideoSpiele";
+});
+    </script>
+</body>
+</html>
